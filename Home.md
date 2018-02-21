@@ -28,3 +28,7 @@
    * What do we want to talk about?
 All the models?
 Pros and cons of each model (interpretability, accuracy on test set)
+
+## 2/20/18 Evening Meeting Notes:
+   * Goal is to clean data by Thursday evening.
+
