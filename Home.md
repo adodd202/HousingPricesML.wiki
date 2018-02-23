@@ -34,8 +34,8 @@ Pros and cons of each model (interpretability, accuracy on test set)
 
 
 ## 2/23/18 Meeting Notes:
-   * Keep cleaning for all
+   * Keep cleaning for all if not done completely (get to the point of matching R class code)
    * Roger - PCA, RF, choose important features, and have explanations
-   * Peter - time series analysis, look at mean, median, range, blah
-   * Michael - time series (w/ Peter)
-   * Andrew - clean, work with Roger, choose important features, make a model
+   * Peter - time series analysis, look at mean, median, range (boxplot?). Look at time-series correlation between FRED and df prices.
+   * Michael - time series (w/ Peter), look at median mean, boxplot, etc. Look at correlation between FRED and df prices.
+   * Andrew - work with Roger, choose important features, make a model
