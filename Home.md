@@ -32,3 +32,10 @@ Pros and cons of each model (interpretability, accuracy on test set)
 ## 2/20/18 Evening Meeting Notes:
    * Goal is to clean data by Thursday evening.
 
+
+## 2/23/18 Meeting Notes:
+   * Keep cleaning for all
+   * Roger - PCA, RF, choose important features, and have explanations
+   * Peter - time series analysis, look at mean, median, range, blah
+   * Michael - time series (w/ Peter)
+   * Andrew - clean, work with Roger, choose important features, make a model
