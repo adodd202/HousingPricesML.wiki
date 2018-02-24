@@ -39,3 +39,6 @@ Pros and cons of each model (interpretability, accuracy on test set)
    * Peter - time series analysis, look at mean, median, range (boxplot?). Look at time-series correlation between FRED and df prices.
    * Michael - time series (w/ Peter), look at median mean, boxplot, etc. Look at correlation between FRED and df prices.
    * Andrew - work with Roger, choose important features, make a model
+
+## 2/24/18 Meeting with Peter and Andrew:
+   * Andrew will make list of features (ones that are dealt with, and ones with are not)
