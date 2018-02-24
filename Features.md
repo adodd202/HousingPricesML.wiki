@@ -2,6 +2,8 @@
 
 Below are the features I have brought in:
 
+## Features that are numeric and do not need to change:
+
 {dtype('int64'): Index(['Id', 'MSSubClass', 'LotArea', 'OverallQual', 'OverallCond',
         'YearBuilt', 'YearRemodAdd', 'BsmtFinSF1', 'BsmtFinSF2', 'BsmtUnfSF',
         'TotalBsmtSF', '1stFlrSF', '2ndFlrSF', 'LowQualFinSF', 'GrLivArea',
@@ -11,14 +13,6 @@ Below are the features I have brought in:
         'ScreenPorch', 'PoolArea', 'MiscVal', 'MoSold', 'YrSold', 'SalePrice'],
        dtype='object'),
  dtype('float64'): Index(['LotFrontage', 'MasVnrArea', 'GarageYrBlt'], dtype='object'),
- dtype('O'): Index(['MSZoning', 'Street', 'Alley', 'LandContour', 'Utilities',
-        'LotConfig', '', 'Neighborhood', 'Condition1', 'Condition2',
-        'BldgType', 'HouseStyle', 'RoofStyle', 'RoofMatl', 'Exterior1st',
-        'Exterior2nd', 'MasVnrType',  'Foundation',
-        'Heating', 'Electrical', 'KitchenQual',
-        'PavedDrive', 'MiscFeature',
-        'SaleType', 'SaleCondition'],
-       dtype='object')}
 
 ## Features that are ordinal (0-5 like quality features), Andrew will address these:
    * PoolQC
@@ -40,24 +34,26 @@ Below are the features I have brought in:
    * FireplaceQu
    * Functional
    * GarageType
+   * KitchenQual
 
 ## Features that are not ordinal, Peter will begin to address these:
-   * 
-   * 
-   * 
-   * 
-   * 
-   * 
-   * 
-   * 
-
-
-'MSZoning', 'Street', 'Alley', 'LandContour', 'Utilities',
-        'LotConfig', '', 'Neighborhood', 'Condition1', 'Condition2',
-        'BldgType', 'HouseStyle', 'RoofStyle', 'RoofMatl', 'Exterior1st',
-        'Exterior2nd', 'MasVnrType',  'Foundation',
-        'Heating', 'Electrical', 'KitchenQual',
-        'PavedDrive', 'MiscFeature',
-        'SaleType', 'SaleCondition'
-
-
+   * MSZoning
+   * Street
+   * Alley
+   * LandContour
+   * Utilities
+   * LotConfig
+   * Neighborhood
+   * Condition1
+   * Condition2
+   * BldgType
+   * HouseStyle
+   * RoofStyle
+   * RoofMatl
+   * Exterior1st
+   * Exterior2nd
+   * Electrical
+   * PavedDrive
+   * MiscFeature
+   * SaleType
+   * SaleCondition
