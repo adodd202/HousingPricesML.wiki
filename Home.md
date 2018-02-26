@@ -42,3 +42,37 @@ Pros and cons of each model (interpretability, accuracy on test set)
 
 ## 2/24/18 Meeting with Peter and Andrew:
    * Andrew will make list of features (ones that are dealt with, and ones with are not)
+
+## 2/26/18 Meeting Notes
+Dimensionality reduction:
+    * PCA
+    * Random forest 
+Which cleaned dataset do we want to use
+    * Choose which models we want to use
+    * How to stack them (wait until Friday/the end)
+* If we are developing a model, use Andrew’s data.
+    * If new dataset comes in, we can just replace it
+We do have 4 models, but not optimized. Stack the few best or all of them?
+    * Combining multiple models that have different approaches. What is the point of stacking models with 70-90 instead of 
+      just the 90s? 
+          * Combination of model optimization and stacking. Have a framework by Friday or so to put our models 
+            through.
+     * Cross validation after stacking?	
+         * Unclear. If we do stacking everything, or permutation of the ways to stack, we should do cross validation. Want 
+           to develop a pipeline to stack. 
+     * Create a function. Def stack(model1 model2 ,etc). then outputs the answers. For each model, we cross validate to 
+       optimize the model. After we stack, we then do 20 different ways to stack, then we cross validate.
+Clustering 
+    *  If we can cluster, then can apply n different models. Make a table to graph 
+
+TODO
+* Clustering the variables
+* Reducing the number of columns
+* Develop model optimization pipeline
+* Develop meta optimization pipeline for stacking 
+
+Peter – random forest and xgboost. KFold to ensure
+Goldman – Lasso and xgboost. KFold to ensure
+Andrew – stacking and stacking and combining
+Roger – Feature reduction and cluster
+	Make all models as functions
