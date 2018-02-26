@@ -57,3 +57,27 @@ Below are the features I have brought in:
    * MiscFeature
    * SaleType
    * SaleCondition
+
+## Suggest to remove near zero-variance predictors:
+   * Street
+   * Utilities
+   * Condition2
+   * RoofMatl
+
+## Features that are left
+   * MSZoning
+   * Alley
+   * LandContour
+   * LotConfig
+   * Neighborhood
+   * Condition1
+   * BldgType
+   * HouseStyle
+   * RoofStyle
+   * Exterior1st
+   * Exterior2nd
+   * Electrical
+   * PavedDrive
+   * MiscFeature
+   * SaleType
+   * SaleCondition
