@@ -70,9 +70,12 @@ TODO
 * Reducing the number of columns
 * Develop model optimization pipeline
 * Develop meta optimization pipeline for stacking 
+* Make all models as functions
 
 Peter – random forest and xgboost. KFold to ensure
+
 Goldman – Lasso and xgboost. KFold to ensure
+
 Andrew – stacking and stacking and combining
+
 Roger – Feature reduction and cluster
-	Make all models as functions
