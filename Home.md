@@ -65,12 +65,17 @@ We do have 4 models, but not optimized. Stack the few best or all of them?
 Clustering 
     *  If we can cluster, then can apply n different models. Make a table to graph 
 
-TODO
+TO DO:
+1. Dropping variables that have zero or near zero correlation to SalePrice
+1.5. Dropping redundant columns and/or columns that features have already been made of. Dropping original columns if they have been made into dummy columns/one hot encoded
+2. Using the scree plot (made by the lovely Andrew Dodd), we shall do a grid search on random forest for 127-150 features.
+* We are using 127-150 features because the scree plot states that 127-150 PC explains 90-95% of the variance. This task might be pretty huge, so we might divide it among our computers. Help speed up the computation time.
+3. With the most important features selected, we can run our linear models. Need to do this because linear regs suffer from multi-colinearity, which could explain why we are getting bad/negative results. 
+
+Stretch Goals:
 * Clustering the variables
-* Reducing the number of columns
 * Develop model optimization pipeline
 * Develop meta optimization pipeline for stacking 
-* Make all models as functions
 
 Peter – random forest and xgboost. KFold to ensure
 
