@@ -68,7 +68,7 @@ Clustering
 TO DO:
 1. Dropping variables that have zero or near zero correlation to SalePrice
 
-2. (1.5 really)Dropping redundant columns and/or columns that features have already been made of. Dropping original columns if they have been made into dummy columns/one hot encoded
+1.5. Dropping redundant columns and/or columns that features have already been made of. Dropping original columns if they have been made into dummy columns/one hot encoded
 
 3. A) Using the scree plot (made by the lovely Andrew Dodd), we shall do a grid search on random forest for 127-150 features.
 * We are using 127-150 features because the scree plot states that 127-150 PC explains 90-95% of the variance. This task might be pretty huge, so we might divide it among our computers. Help speed up the computation time.
