@@ -87,4 +87,4 @@ Goldman – Lasso and xgboost. KFold to ensure
 
 Andrew – stacking and stacking and combining
 
-Roger – Feature reduction and cluster
+Roger – Feature reduction and cluster(Expectation Maximum)
