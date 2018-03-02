@@ -1,7 +1,7 @@
 ## Drawback on models:
 Linear Regressions (OLS, Lasso, Ridge, Elasticnet)
 - Normality 
-- Fixed by: Box-Cox and log non-normal 
+- Box-Cox and log non-normal 
 
 Random Forest
 - Impurity reduction is biased to columns with more categories
