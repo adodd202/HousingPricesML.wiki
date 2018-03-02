@@ -2,6 +2,7 @@
 Linear Regressions (OLS, Lasso, Ridge, Elasticnet)
 - Normality 
 -- Box-Cox and log non-normal 
+
 Random Forest
 - Impurity reduction is biased to columns with more categories
 - Faces problems of multicolinearity when it comes to impact on SalesPrice
