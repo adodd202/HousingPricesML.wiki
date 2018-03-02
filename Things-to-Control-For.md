@@ -1,4 +1,14 @@
-To Do:
+## Drawback on models:
+Linear Regressions (OLS, Lasso, Ridge, Elasticnet)
+- Normality 
+-- Box-Cox and log non-normal 
+Random Forest
+- Impurity reduction is biased to columns with more categories
+- Faces problems of multicolinearity when it comes to impact on SalesPrice
+-- This is not a problem for feature selection, since our purpose is to drop similar columns. Can pose a problem if we use RF to assess impact.
+
+
+## To Do:
 - Inflation 
 - Sale Condition (Family, Abnormal, Foreclosure, etc.)
 - Understand Relationship (if any) between outliers
